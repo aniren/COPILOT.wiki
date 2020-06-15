@@ -1,5 +1,3 @@
-<img src= "https://www.dropbox.com/s/6ivygm99i747sxx/COPILOT%20Logo.png?dl=0" width="300"/>
-
 ## Socio bio COoPeratIve tooLkit for the robOTs of the future
 
 The ultimate goal of COPILOT is to generate and validate new knowledge in socially cooperative Human-robot interaction core technology to increase autonomy in robotic solutions, reduce existing technological barriers and increase the range of applications of assistive robotic systems for reliable, continuous, transparent and safe interaction with the user who is receiving an assistive force from the robot.
